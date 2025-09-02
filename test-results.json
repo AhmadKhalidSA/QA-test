@@ -1,0 +1,197 @@
+{
+  "config": {
+    "configFile": "/Users/ahmed/devFolder/QA/playwright.config.ts",
+    "rootDir": "/Users/ahmed/devFolder/QA/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/Users/ahmed/devFolder/QA/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/ahmed/devFolder/QA/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 5,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "checkout-flow.spec.ts",
+      "file": "checkout-flow.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "SauceDemo Automated Test Suite - Job Assignment",
+          "file": "checkout-flow.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "User can select 3 random items and complete checkout successfully",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22280,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "🚀 Starting test - Navigating to SauceDemo...\n"
+                        },
+                        {
+                          "text": "🔐 Logging in with standard_user...\n"
+                        },
+                        {
+                          "text": "✅ Successfully logged in and on products page\n"
+                        },
+                        {
+                          "text": "🛒 Selecting 3 random products...\n"
+                        },
+                        {
+                          "text": "📦 Found 6 products available\n"
+                        },
+                        {
+                          "text": "🎲 Selected random indices: 0, 5, 4\n"
+                        },
+                        {
+                          "text": "➕ Adding product 1/3 (index: 0) to cart...\n"
+                        },
+                        {
+                          "text": "   Button selector: add-to-cart-sauce-labs-backpack\n"
+                        },
+                        {
+                          "text": "   Cart badge now shows: 1\n"
+                        },
+                        {
+                          "text": "➕ Adding product 2/3 (index: 5) to cart...\n"
+                        },
+                        {
+                          "text": "   Button selector: add-to-cart-test.allthethings()-t-shirt-(red)\n"
+                        },
+                        {
+                          "text": "   Cart badge now shows: 2\n"
+                        },
+                        {
+                          "text": "➕ Adding product 3/3 (index: 4) to cart...\n"
+                        },
+                        {
+                          "text": "   Button selector: add-to-cart-sauce-labs-onesie\n"
+                        },
+                        {
+                          "text": "   Cart badge now shows: 3\n"
+                        },
+                        {
+                          "text": "✅ Successfully added 3 items to cart\n"
+                        },
+                        {
+                          "text": "🛒 Navigating to cart page...\n"
+                        },
+                        {
+                          "text": "✅ Cart page shows 3 items\n"
+                        },
+                        {
+                          "text": "💳 Proceeding to checkout...\n"
+                        },
+                        {
+                          "text": "📝 Filling checkout information...\n"
+                        },
+                        {
+                          "text": "✅ On checkout overview page\n"
+                        },
+                        {
+                          "text": "✅ Overview shows 3 items\n"
+                        },
+                        {
+                          "text": "🏁 Finishing the order...\n"
+                        },
+                        {
+                          "text": "✅ Order completed successfully!\n"
+                        },
+                        {
+                          "text": "🎉 Test completed successfully - Order placed!\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-01T13:30:27.218Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bd61b1856f0a92f3f43c-2d8158bc62a418a1c940",
+              "file": "checkout-flow.spec.ts",
+              "line": 4,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-09-01T13:30:26.905Z",
+    "duration": 22803.163,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
